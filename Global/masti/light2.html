@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #bg{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100vw;height: 100vh;
+
+        }
+    </style>
+</head>
+<body id="bg">
+    <button id="btn">Click</button>
+</body>
+<script>
+    let bg = document.querySelector("#bg")
+    let btn = document.querySelector("#btn")
+    let value = 0;
+    btn.addEventListener("click", () =>{
+        if(value == 0){
+            bg.style.background = "yellow"
+            value = 1;
+            btn.innerHTML = "ON"
+        }else{
+             bg.style.background = "black"
+            value = 0;
+            btn.innerHTML = "OFF"
+        }
+    })
+</script>
+</html>

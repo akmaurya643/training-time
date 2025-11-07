@@ -1,0 +1,31 @@
+@import "tailwindcss";
+.option{
+    -webkit-appearance:none;
+    -moz-appearance: none;
+    color: black;
+    appearance: none    ;
+}
+.list-place{
+    display: none;
+}
+.list-hover:hover .list-place{
+    display: flex;
+   
+    border: none;
+}
+.list-hover:hover{
+    /* background-color: transparent; */
+    color: #000;
+}
+
+
+/* .list-place ul {
+  scrollbar-width: none;
+  -ms-overflow-style: none;  
+  overflow: scroll;
+} */
+
+
+.list-place ul::-webkit-scrollbar {
+  display: none;
+}

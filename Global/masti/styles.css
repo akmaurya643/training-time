@@ -1,0 +1,146 @@
+/* सामान्य स्टाइलिंग और रीसेट */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f5f8; /* हल्के ग्रे बैकग्राउंड */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* ऊपर की ओर संरेखित करें */
+    min-height: 100vh;
+}
+
+/* मुख्य कार्ड कंटेनर */
+.subscription-card {
+    background-color: #ffffff; /* सफेद कार्ड बैकग्राउंड */
+    border-radius: 8px; /* हल्के गोल किनारे */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* हल्का शैडो */
+    width: 100%;
+    max-width: 800px; /* अधिकतम चौड़ाई निर्धारित करें */
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* कार्ड का मुख्य शीर्षक */
+.card-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eeeeee; /* शीर्षक के नीचे हल्की लाइन */
+}
+
+/* सामग्री के लिए Flexbox रैपर (दो कॉलम के लिए) */
+.card-content-wrapper {
+    display: flex;
+    gap: 40px; /* कॉलम के बीच की दूरी */
+}
+
+/* सेक्शन कॉलम स्टाइल (Subscription/Billing) */
+.section-column {
+    flex: 1; /* दोनों कॉलम को समान चौड़ाई दें */
+    padding-right: 20px;
+}
+
+/* दो कॉलम के बीच की ऊर्ध्वाधर डिवाइडर लाइन */
+.subscription-details-column {
+    border-right: 1px dashed #dddddd; /* बिंदीदार रेखा */
+    padding-right: 40px;
+}
+
+/* सेक्शन हेडिंग (जैसे "Subscription details", "Billing info") */
+.section-heading {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+/* "General details" के ऊपर अतिरिक्त मार्जिन */
+.general-details-margin {
+    margin-top: 25px;
+}
+
+/* एक्टिव स्टेटस टैग */
+.status-tag {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-left: 10px;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.status-tag.active {
+    background-color: #e6f6f0; /* हल्के हरा बैकग्राउंड */
+    color: #38a169; /* हरा टेक्स्ट */
+}
+
+/* #7844- Basic Essentials Plan ब्लॉक */
+.detail-block {
+    margin-bottom: 30px;
+}
+
+.detail-block .detail-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333333;
+    margin: 0;
+}
+
+.detail-price {
+    font-size: 14px;
+    color: #888888;
+    margin-top: 4px;
+}
+
+/* सामान्य विवरण के लिए ग्रिड लेआउट */
+.detail-grid {
+    display: grid;
+    grid-template-columns: 120px 1fr; /* दो कॉलम: 120px लेबल के लिए, बाकी वैल्यू के लिए */
+    gap: 15px 10px;
+}
+
+/* लेबल (जैसे Customer, Address) */
+.detail-label {
+    font-size: 13px;
+    color: #888888;
+    margin: 0;
+}
+
+/* वैल्यू (जैसे Oliver King, 15 Jun 2025) */
+.detail-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333333;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* मल्टी-लाइन वैल्यू के लिए ग्रुप (जैसे Address) */
+.detail-group .detail-info {
+    font-size: 14px;
+    color: #333333;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* रेस्पॉन्सिवनेस */
+@media (max-width: 650px) {
+    .card-content-wrapper {
+        flex-direction: column; /* छोटे स्क्रीन पर कॉलम को एक के ऊपर एक रखें */
+        gap: 30px;
+    }
+
+    .subscription-details-column {
+        border-right: none; /* ऊर्ध्वाधर डिवाइडर हटाएँ */
+        border-bottom: 1px dashed #dddddd; /* क्षैतिज डिवाइडर जोड़ें */
+        padding-right: 0;
+        padding-bottom: 30px;
+    }
+}

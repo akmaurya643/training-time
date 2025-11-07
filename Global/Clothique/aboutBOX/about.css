@@ -1,0 +1,381 @@
+section {
+    padding: 0 1rem;
+}
+
+.about-hero {
+    width: 100%;
+    height: 880px;
+    /* background-color: red; */
+    padding: 1rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.about-hero .about-nav {
+    width: 100%;
+    font-family: var(--bs-font-sans-serif);
+    font-size: large;
+
+}
+
+.about-hero .about-nav p a {
+    font-weight: 500;
+    color: #212329;
+}
+
+.about-hero .about-product-container {
+    width: 100%;
+    height: 750px;
+    margin: .5rem 0;
+    /* background: rgb(193, 160, 160); */
+    display: flex;
+    align-items: center;
+}
+
+.about-product-container .about-left,
+.about-product-container .about-right {
+    width: 50%;
+    height: 100%;
+}
+.about-product-container .about-left .image-bg{
+    /* background-color: rgb(249, 141, 9); */
+    width: 100%;
+}
+.about-product-container .about-left .image-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-hero .about-product-container .about-right .Product-information {
+    line-height: 40px;
+    padding: 0 2rem;
+}
+
+.about-hero .about-product-container .about-right .Product-information h1 {
+    font-size: xx-large;
+    color: #212329;
+}
+
+.about-hero .about-product-container .about-right .Product-information .rating-box .rating {
+    color: goldenrod;
+}
+
+.about-hero .about-product-container .about-right .Product-information .price-box .price {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: gray;
+}
+
+.about-hero .about-product-container .about-right .Product-information .price-box .priceDiscount {
+    font-size: 1rem;
+    text-decoration: line-through;
+
+    color: gray;
+}
+
+.about-hero .about-product-container .about-right .Product-information p {
+    display: block;
+    font-size: 1.2rem;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    line-height: 30px;
+}
+
+
+.btn-check {
+    display: none;
+}
+
+.color-toggle {
+    padding: .1rem 0;
+}
+
+.btn-check:checked+.btn {
+
+    border: rgb(89, 88, 88) solid 2px;
+}
+
+.btn {
+
+
+    padding: 5px;
+    font-size: 1rem;
+    margin: 0 .5rem;
+    border-radius: 5px;
+}
+
+.btn-check:checked+.btn2 {
+padding: 4px 8px;
+    border: rgb(89, 88, 88) solid 2px;
+}
+
+.btn2 {
+    margin: .2rem;
+    font-size: 1rem;
+    color: yellow;
+    border-radius: 5px;
+}
+
+.rating-container {
+    display: flex;
+    gap: .3rem;
+    align-items: center;
+}
+
+.product-quantity {
+    margin-top: .2rem;
+}
+
+.input-group-product-qty {
+    display: flex;
+    gap: 5px;
+
+}
+
+.input-group-product-qty button {
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    padding: 5px 8px;
+}
+
+.input-group-product-qty input {
+    outline: none;
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    padding-left: 4px;
+}
+
+.qty-button {
+    padding: 1rem 0;
+    display: flex;
+    gap: 2rem;
+}
+
+.qty-button .btn-button {
+    outline: none;
+    border: none;
+    padding: .7rem 3rem;
+    font-size: 1.4rem;
+    border-radius: 8px;
+    color: white;
+}
+
+.btn-add {
+    background-color: #212329;
+}
+
+.btn-buy {
+    background-color: #828eab;
+}
+
+.meta-product {
+
+    line-height: 30px;
+}
+
+.meta-product .meta {
+    display: flex;
+    gap: 3px;
+
+}
+
+.meta-product .meta h6 {
+    font-size: 18px;
+}
+
+.meta-product .meta span {
+    font-size: 18px;
+}
+
+.meta-product .meta a {
+    color: #212329;
+}
+
+
+.Product-Description {
+    width: 100%;
+    height: auto;
+    display: flex;
+    padding: .5rem 0;
+    justify-content: center;
+    align-items: center;
+    /* background-color: red; */
+    flex-direction: column;
+}
+
+.Product-Description .pages-btn-box {
+    display: flex;
+    gap: .5rem;
+    align-items: center;
+    padding: 1rem 0;
+    /* background-color: blue; */
+}
+
+.Product-Description .pages-btn-box button {
+    padding: .6rem 2rem;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+}
+
+.Product-Description .Description-box {
+    height: auto;
+    width: 100%;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+}
+
+.Product-Description .Description-box .list-unstyled {
+    padding: 0 2rem;
+}
+
+.Product-Description .Description-box .list-unstyled li {
+    text-transform: capitalize;
+
+    list-style: disc;
+    font-size: 15px;
+}
+
+.Additional-Information-box {
+    height: auto;
+    display: none;
+    padding: 3rem 2rem;
+    background-color: #fcfcfd;
+}
+
+.Additional-Information-box p {
+    font-size: large;
+}
+
+.Customer-Reviews {
+    height: auto;
+    padding: 1rem 0;
+    display: none;
+    flex-direction: column;
+    background-color: #fcfcfd;
+}
+
+.review-box {
+    padding: 1rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+
+.review-box .col {
+    display: flex;
+    gap: 2rem;
+}
+
+.review-box .image-holder {
+    height: 100px;
+    width: 110px;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.review-box .image-holder img {
+    width: 100%;
+    height: 100%;
+}
+
+.rating-container .rating {
+    color: yellow;
+}
+
+.review-header .author-name {
+    font-size: larger;
+    font-weight: 700;
+}
+
+.review-header .review-date {
+    font-size: larger;
+}
+
+.review-content p {
+    font-size: smaller;
+}
+
+.add-review {
+    padding: 1rem 0;
+    /* background-color: aquamarine; */
+}
+
+.add-review h3 {
+    font-size: x-large;
+    color: #212329;
+}
+
+.review-rating span {
+    font-size: large;
+}
+
+/* .rating-container input{
+    width: 100%;
+    border: none;
+} */
+
+.form-group {
+    width: 100%;
+}
+
+.form-group input[type="file"] {
+    background-color: rgba(220, 231, 248, 0.721);
+    width: 100%;
+    border: .3px solid #4f5052;
+    border-radius: 4px;
+}
+
+.form-group input[type="file"]::file-selector-button {
+    border: none;
+    height: 40px;
+    width: 120px;
+    font-size: large;
+    color: #4f5052;
+    background-color: rgba(116, 162, 241, 0.721);
+
+}
+
+.form-group .pb {
+    padding-bottom: .4rem;
+}
+
+.form-group .pb .form-control {
+    width: 100%;
+    padding: .8rem .4rem;
+    font-size: 1rem;
+    border: .3px solid #4f5052;
+    border-radius: 4px;
+    color: #4f5052;
+}
+
+.check-descripation {
+    display: flex;
+    gap: 1rem;
+}
+
+.check-descripation .checked {
+    height: 2rem;
+    width: 1.3rem;
+}
+
+.form-group button[ type="submit"] {
+    width: 100%;
+    padding: .5rem 0;
+    outline: none;
+    background-color: #212329;
+    color: #fcfcfd;
+    font-size: large;
+    text-transform: uppercase;
+    border-radius: 4px;
+}

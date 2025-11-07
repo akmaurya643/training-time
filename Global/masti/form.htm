@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <font>
+        <input type="text" name="first" id="" placeholder="first name">
+        <input type="text" name="last" id="" placeholder="last name">
+        <input type="text" name="number" id="" placeholder="number">
+    </font>
+    <p></p>
+</body>
+<script>
+    let p = "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore obcaecati blanditiis officia nulla sint iste quae assumenda reiciendis iusto dolor?"
+    let sli = p.split(" ")
+    for (let i = 0; i < sli.length; i++) {
+        const element = sli[i];
+        // console.log(element.slice(1))
+        console.log((element.charAt(0).toLocaleUpperCase())+element.slice(1))
+        
+    }
+// let text = sli.map( (sli) => sli.charAt(0).toLocaleUpperCase())
+// console.log(text)
+</script>
+</html> 

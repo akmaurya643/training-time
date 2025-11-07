@@ -1,0 +1,63 @@
+.loginContainer {
+    width: 30%;
+    height: auto;
+    border-radius: 15px;
+    background-color: beige;
+    padding: 10px;
+
+}
+
+.loginForm {
+    
+    padding: 20px;
+    height: 100%;
+    /* background-color: blanchedalmond; */
+    width: 100%;
+  
+
+}
+
+.inputGroup{
+    padding: 15px;
+}
+.loginInput{
+  
+    margin: 1px 0;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+.loginTitle {
+    text-align: center;
+    padding-top: 1rem;
+    margin-bottom: 20px;
+}
+.text{
+    text-align: center; 
+    font-size: 14px;
+}
+
+/* .loginInput {
+
+
+    width: 80%;
+    height: 40px;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+} */
+.loginButton {
+    width: 95%;
+    height: 40px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: teal;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}

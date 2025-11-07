@@ -1,0 +1,214 @@
+.hero2 {
+    padding: 2rem;
+    height: 340px;
+    width: 100%;
+    background-image: url('https://demo.templatesjungle.com/clothique/images/banner-1.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    line-height: 4rem;
+}
+
+.page-name {
+    width: 100%;
+    padding: .5rem;
+    font-size: large;
+    color: rgb(128, 128, 128);
+    /* background-color: aquamarine; */
+}
+
+.page-name p a {
+    color: rgb(128, 128, 128);
+    text-decoration: none;
+}
+
+.container-name {
+    width: 100%;
+    padding: .2rem;
+    color: #212329;
+    font-size: 3rem;
+
+}
+
+.container-name h2 {
+    font-weight: 300;
+}
+
+
+
+section .product-name-and-card {
+    display: flex;
+    width: 100%;
+    height: auto;
+     padding: 2rem 1rem;
+
+}
+
+section .product-name-and-card .name-left {
+    /* background-color: aqua; */
+    width: 16%;
+    height: 100%;
+    padding: 0 0 2rem 0;
+    border-right: 1px solid slategray;
+}
+
+.input-box {
+    width: 100%;
+    height: 2.5rem;
+    /* background: red; */
+    position: relative;
+    margin-bottom: .5rem;
+    border-radius: 5px;
+    border-bottom: 1px solid #212329;
+}
+
+.input-box input {
+    width: 100%;
+    outline: none;
+    font-size: large;
+    padding: 3px 5px;
+    height: 98%;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(215, 223, 244, 0.84);
+}
+
+.input-box svg {
+    position: absolute;
+    right: 2px;
+    top: 5px;
+}
+
+.Categories h2 {
+    color: #212329;
+}
+
+.Categories h3 {
+    font-weight: 300;
+}
+
+section .product-name-and-card .card-right {
+    width: 84%;
+    height: 100%;
+    /* background-color: blue; */
+}
+
+.Categories ul {
+    width: 100%;
+}
+
+.Categories ul li {
+    padding: 0px 0;
+    font-size: 1.1rem;
+    text-transform: capitalize;
+}
+
+.showing-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: .3rem 1.5rem;
+    /* background-color: antiquewhite; */
+}
+
+.showing-box .showing-product p {
+    font-size: large;
+    font-weight: 500;
+    color: rgb(128, 128, 128);
+}
+
+.showing-box .sort-by .form-control {
+    padding: .5rem .4rem;
+    border-radius: 8px;
+}
+
+.card-list-and-box{
+    width: 100%;
+    height: auto;
+    display: flex;
+   gap: 2rem;
+   flex-wrap: wrap;
+   padding:2rem 1.5rem;
+    align-items: center;
+   
+    
+}
+.card-list-and-box .card-box{
+    width: 17rem;
+    padding: 1rem;
+    height: auto;
+    
+    border-radius: 8px;
+    transition: all ease .3s;
+   
+}
+.card-list-and-box .card-box:hover{
+    background-color: azure;
+
+}
+.card-product-image3{
+    
+    width: 100%;
+    height: 380px;
+    /* background-color: red; */
+}
+
+.card-product-image3 img{
+    width: 100%;
+   height: 100%;
+    object-fit: cover;
+}
+
+.add-to-card3{
+    padding: 0 10px;
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    transition: all ease .3s;
+    
+}
+.card-product-name .old-price{
+    font-size: 12px;
+}
+.card-product-name .price-off{
+    font-size: 10px;
+}
+.card-list-and-box .card-box:hover .add-to-card3{
+    display: flex;
+}
+.add-to-card3 .input-box2{
+    width: 4rem;
+}
+.add-to-card3 .input-box2 input{
+    /* border: none; */
+    width: 100%;
+    font-size: .8rem;
+    outline: none;
+    border-radius: 5px;
+    padding: .5rem 2px;
+}
+.add-btn{
+    width: 8rem;
+   
+}
+.add-btn button{
+     background-color: #434552;
+    outline: none;
+    border: none;
+    display: flex;
+    font-size: 14px;
+    padding: .5rem 3px;
+    border-radius: 5px;
+    width: 100%;
+    color: #a8a9b3;
+}
+.like-btn{
+    width: 3rem;
+}
+.like-btn button{
+     width: 100%;
+    outline: none;
+    border-radius: 5px;
+    padding: .2rem 2px;
+}

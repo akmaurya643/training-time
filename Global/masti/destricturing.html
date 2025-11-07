@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black;">
+    <script>
+        const foods = ["apple", "rice", "chicken", "milk"]
+
+        // const food1 = foods[0]
+        // const food2 = foods[1]
+        // const food3 = foods[2]
+        // const food4 = foods[3]
+        // console.table(food1, food2, food3, food4)
+        const [food1, food2, food3, food4] = foods
+         console.table(food1, food2, food3, food4)
+
+
+
+         const user = {
+            name: "avnish maurya",
+            email: "akmaurya343@gmail.com",
+            password: "123456",
+            address:{
+                city: "chandigrah",
+                pinCode: "438788192"
+            }
+         }
+         const {name, email, password, address,} = user
+         const {address:{city}} = user
+         console.table(name , email, password, address ,city)
+
+         function demo(props){
+            console.log(props.address)
+         }
+         demo(user)
+
+                function demo2({name, email, password}){
+            console.log(name)
+            console.log(email)
+            console.log(password)
+         }
+         demo2(user)
+
+         function demoArray(food){
+            console.log(food)
+         }
+         demoArray(foods)
+          function demoArray2([apple, rice, chicken,milk]){
+            console.log(apple)
+            console.log(rice)
+            console.log(chicken)
+            console.log(milk)
+         }
+         demoArray2(foods)
+    </script>
+</body>
+</html>

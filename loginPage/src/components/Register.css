@@ -1,0 +1,58 @@
+
+.registerContainer {
+    width: 30%;
+    height: auto;
+    border-radius: 15px;
+    background-color: beige;
+
+    padding: 10px;
+}
+
+.registerForm {
+    padding: 20px;
+    height: 100%;
+    width: 100%;
+}
+
+
+.registerInput{
+    display: block;
+    margin: 1px 0px;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+.registrTitle {
+    text-align: center;
+    padding-top: 1rem;
+    margin-bottom: 20px;
+}
+.text{
+    text-align: center; 
+    font-size: 14px;
+}
+
+/* .loginInput {
+
+
+    width: 80%;
+    height: 40px;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+} */
+.registerButton {
+    width: 95%;
+    height: 40px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: teal;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}

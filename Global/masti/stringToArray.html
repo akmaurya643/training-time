@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid #333;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" id="input">
+    <p id="p"></p>
+    <table>
+        <th>    
+
+        </th>
+        <tr id="tr">
+
+        </tr>
+    </table>
+</body>
+<script>
+    let text = document.getElementById("p")
+
+    let input = document.getElementById("input").value
+    console.log(input)
+    text.innerText = input
+    let textbox = text.textContent
+    let tr = document.getElementById("tr")
+    let box = ""
+    let p = textbox.split(" ")
+    for (let i = 0; i < p.length; i++) {
+        const element = p[i];
+        let loptext = (element.charAt(0).toUpperCase()) + element.slice(1)
+        box += `<td>${loptext}</td>`
+    }
+    tr.innerHTML = box
+</script>
+
+</html>

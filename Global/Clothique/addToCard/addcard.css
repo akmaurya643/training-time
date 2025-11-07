@@ -1,0 +1,195 @@
+.card-list-and-box {
+    display: flex;
+    width: 100%;
+    height: auto;
+    margin: 3.5rem 0;
+    padding: 1rem 2rem;
+    justify-content: space-between;
+}
+
+.card-list {
+    width: 70%;
+    border-right: 1px solid #333;
+    /* background-color: red; */
+}
+
+.card-list .table {
+    width: 100%;
+    height: 300px;
+    /* background-color: aliceblue; */
+}
+
+th {
+    font-size: large;
+    color: #212329;
+}
+
+th,
+td {
+    border-bottom: 1px solid #333;
+}
+
+.card-product-list {
+    width: 45%;
+    height: 200px;
+    padding: 1rem 0;
+    
+
+}
+
+.card-product-list .image-main-box {
+    display: flex;
+    gap: 1rem;
+
+    align-items: center;
+}
+
+.card-product-list .image-main-box .image-box {
+    width: 150px;
+    height: 200px;
+    background-color: rgba(247, 107, 7, 0.799);
+    border-radius: 8px;
+}
+
+.card-product-list .image-main-box .image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-detail .card-title a {
+    text-decoration: none;
+    color: #212121;
+    font-size: 1.4rem;
+}
+
+.quantity-main {
+    width: 22%;
+    height: 200px;
+    padding: 1rem 0;
+
+
+}
+
+.quantity-main .input-group {
+    background-color: rgb(251, 253, 255);
+    padding: 2px 0px 2px 3px;
+    width: 10rem;
+    display: flex;
+    gap: 0;
+    border-radius: 5px;
+    border: 1px solid #445324;
+
+
+}
+
+.quantity-main .input-group .form-control {
+    width: 5rem;
+    padding: 7px;
+    outline: none;
+    border: none;
+}
+
+.quantity-main .input-group .btn-number {
+    outline: none;
+    border: none;
+    padding: 5px 10px;
+    background-color: rgb(251, 253, 255);
+    transition: all ease .3s;
+}
+
+.quantity-main .input-group .btn-number:hover {
+    background-color: rgb(108, 109, 109);
+}
+
+.price-box {
+    width: 19%;
+    height: 200px;
+    padding: 1rem 0;
+
+}
+
+.price-box .total-price span {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #212329;
+}
+
+.delete-card {
+    width: 5%;
+    height: 200px;
+    padding: 1rem 0;
+}
+
+.delete-card .card-remove a {
+    color: #212121;
+}
+
+
+.total-price-container {
+    width: 30%;
+    padding: 1rem 2rem;
+
+}
+
+.total-price-container h1 {
+    font-size: 2rem;
+    padding: .4rem 0;
+}
+
+.total-price2 {
+    width: 100%;
+}
+
+.total-price2 .table {
+    margin-top: 1rem;
+    margin-bottom: 3.4rem;
+}
+
+.total-price2 .table tbody tr th {
+    width: 240px;
+    padding: .4rem 0;
+    text-transform: uppercase;
+    text-align: start;
+    border-bottom: 1px solid #333;
+    border-top: 1px solid #333;
+}
+
+.total-price2 .table tbody tr td {
+    width: 240px;
+    padding: .4rem 0;
+
+    text-transform: uppercase;
+    text-align: start;
+    border-bottom: 1px solid #333;
+    border-top: 1px solid #333;
+}
+
+.button-wrap {
+    width: 100%;
+    padding: 2rem 0;
+}
+
+.button-wrap .btn-box {
+    display: flex;
+    gap: 1rem;
+}
+
+.button-wrap .btn-box .col-md .btn {
+    background-color: #212121;
+}
+
+.button-wrap .col-md {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.button-wrap .col-md .btn {
+    width: 100%;
+    font-size: 1.2rem;
+    padding: 1rem 0;
+    border-radius: 10px;
+    outline: none;
+    color: #fff;
+    background-color: #828eab;
+}
