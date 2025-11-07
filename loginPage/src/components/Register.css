@@ -56,3 +56,16 @@
     font-size: 16px;
     cursor: pointer;
 }
+
+.error {
+    color: red;
+    position: absolute;
+    font-size: 12px;
+    margin-top: 5px;
+    /* display: none; */
+}
+.show {
+    color: green;
+    font-size: 12px;
+    margin-top: 5px;
+}

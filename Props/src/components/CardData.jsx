@@ -34,13 +34,13 @@ const cardContent = [
     {
         title: "Card Title 6",
         description: "This is the description for Card 6.",
-        imageUrl: "https://images.unsplash.com/photo-1762071406923-3f5c3f5e2e8b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=60&w=600",
+        imageUrl: "https://images.unsplash.com/photo-1746192703433-9313b8ebcc4a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=600",
         buttonText: "Learn More",
     },
     {
         title: "Card Title 7", 
         description: "This is the description for Card 7.",
-        imageUrl: "https://images.unsplash.com/photo-1762071406923-3f5c3f5e2e8b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=60&w=600",
+        imageUrl: "https://plus.unsplash.com/premium_photo-1681881621121-fa356c863806?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEyfHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=600",
         buttonText: "Learn More",
     },
     {
